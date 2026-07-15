@@ -1,0 +1,65 @@
+.mainLayout { 
+  display: flex; 
+  flex-direction: column; 
+  min-height: 100vh; 
+} 
+
+.header { 
+  background: rgba(10, 15, 30, 0.75); 
+  backdrop-filter: blur(16px); 
+  -webkit-backdrop-filter: blur(16px); 
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06); 
+  position: sticky; 
+  top: 0; 
+  z-index: 100; 
+} 
+
+.nav { 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+  max-width: 1100px; 
+  margin: 0 auto; 
+  padding: 16px 20px; 
+  width: 100%; 
+} 
+
+.logo { 
+  font-size: 1.5rem; 
+  font-weight: 800; 
+  background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--accent))); 
+  -webkit-background-clip: text; 
+  -webkit-text-fill-color: transparent; 
+  cursor: pointer; 
+  text-decoration: none; 
+} 
+
+.backBtn { 
+  color: hsl(var(--muted)); 
+  text-decoration: none; 
+  font-size: 0.95rem; 
+  transition: var(--transition); 
+  display: flex; 
+  align-items: center; 
+  gap: 8px; 
+} 
+
+.backBtn:hover { 
+  color: hsl(var(--foreground)); 
+} 
+
+.mainContent { 
+  flex-grow: 1; 
+  padding: 40px 20px; 
+  max-width: 1100px; 
+  width: 100%; 
+  margin: 0 auto; 
+} 
+
+.footer { 
+  border-top: 1px solid rgba(255, 255, 255, 0.06); 
+  padding: 24px 20px; 
+  text-align: center; 
+  color: hsl(var(--muted)); 
+  font-size: 0.9rem; 
+}
